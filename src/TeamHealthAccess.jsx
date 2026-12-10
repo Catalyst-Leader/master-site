@@ -165,11 +165,14 @@ export default function TeamHealthAccess() {
                 Team Health Diagnostic
               </h1>
               <p style={{ fontSize: "16px", color: COLORS.slateLight, lineHeight: 1.75, fontWeight: "300", margin: "0 0 32px", maxWidth: "540px" }}>
-                You're in. Run the diagnostic on paper with the printable kit, or start a digital session where your team answers online. The expanded guide below helps you read the results either way.
+                You're in. Start a digital session where your team answers online and you see the results side by side. Prefer paper? The print kit is here too. The expanded guide below helps you read the results either way.
               </p>
               <div style={{ display: "flex", gap: "20px", alignItems: "center", flexWrap: "wrap" }}>
-                <a href="/team-health/print" target="_blank" rel="noopener noreferrer" style={primaryBtn}>
-                  <span>↓</span> Open the Print Kit
+                <a href="#digital" style={primaryBtn}>
+                  Start a Digital Session <span>↓</span>
+                </a>
+                <a href="/team-health/print" target="_blank" rel="noopener noreferrer" style={{ ...primaryBtn, background: "transparent", border: `1.5px solid ${COLORS.slateLight}`, color: COLORS.cream }}>
+                  Open the Print Kit
                 </a>
                 <button onClick={signOut} style={{ background: "none", border: "none", color: COLORS.slateLight, fontFamily: "'Inter', sans-serif", fontSize: "13px", textDecoration: "underline", textUnderlineOffset: "4px", cursor: "pointer" }}>
                   Sign out on this device
@@ -178,11 +181,11 @@ export default function TeamHealthAccess() {
             </div>
           </div>
           {/* Digital option */}
-          <div style={{ background: COLORS.white, padding: "64px 24px", borderBottom: `1px solid ${COLORS.border}` }}>
+          <div id="digital" style={{ background: COLORS.white, padding: "64px 24px", borderBottom: `1px solid ${COLORS.border}` }}>
             <div style={{ maxWidth: "720px", margin: "0 auto" }}>
               <div style={{ display: "flex", alignItems: "center", gap: "10px", marginBottom: "16px" }}>
                 <div style={{ width: "32px", height: "1px", background: COLORS.crimson }} />
-                <span style={{ fontSize: "11px", fontWeight: "600", letterSpacing: "3px", color: COLORS.crimson, textTransform: "uppercase" }}>Digital Option</span>
+                <span style={{ fontSize: "11px", fontWeight: "600", letterSpacing: "3px", color: COLORS.crimson, textTransform: "uppercase" }}>Recommended · Digital</span>
               </div>
               <h2 style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "clamp(24px, 4vw, 34px)", fontWeight: "700", color: COLORS.ink, lineHeight: 1.2, letterSpacing: "-0.5px", margin: "0 0 12px" }}>
                 Run it online with your team.

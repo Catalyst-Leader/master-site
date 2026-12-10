@@ -26,18 +26,18 @@ const PILLARS = [
 ];
 
 const STEPS = [
-  { number: "01", title: "Choose print or digital",
-    desc: "Print one worksheet per team member, or start a digital session and send your team a single link. Either way it is 15 statements across three pillars, each rated 1–5." },
-  { number: "02", title: "Gather Your Team",
-    desc: "This tool is built for a group setting — a staff meeting, leadership retreat, or team training day. Set aside 10–15 minutes." },
-  { number: "03", title: "Everyone Fills It Out Independently",
-    desc: "Each person completes the worksheet on their own, in silence — rating their honest experience of the team, not how they think things should be." },
-  { number: "04", title: "Collect the Worksheets",
-    desc: "The facilitator collects all completed sheets. Individual responses are not shared with the group." },
-  { number: "05", title: "Tally the Scores",
-    desc: "Use the Facilitator Tally Sheet to record each person's pillar scores and calculate a team average. Add and divide — no tools required." },
-  { number: "06", title: "Read the Results with Your Team",
-    desc: "Use the Score Interpretation Guide to understand what each score means and what to do next. This is where the real conversation begins." },
+  { number: "01", title: "Start an Online Session",
+    desc: "Unlock the diagnostic with your access code, name your team, and start a session. It takes under a minute and gives you a private dashboard." },
+  { number: "02", title: "Share One Link with Your Team",
+    desc: "Send the team link by text, email, or chat. Everyone answers 15 statements on their phone or computer in about 5 minutes. It is completely anonymous, and they never see results." },
+  { number: "03", title: "Answer as the Leader",
+    desc: "On your dashboard, rate the same 15 statements honestly about your team, so you can see how your read compares to theirs." },
+  { number: "04", title: "See the Results Side by Side",
+    desc: "Once at least 3 team members respond, you see your score next to your team's average for each pillar, with a note on any gap between how you and your team see things." },
+  { number: "05", title: "Read the Guidance with Your Team",
+    desc: "Each pillar comes with a written diagnosis and specific next steps for its score band. Use it to start the real conversation." },
+  { number: "06", title: "Or Run It on Paper",
+    desc: "Prefer a room full of people with pens? Open the print kit: participant worksheets, a facilitator tally sheet, and the interpretation guide, ready to print or save as a PDF." },
 ];
 
 function BuyBlock() {
@@ -94,7 +94,7 @@ export default function TeamHealthLanding() {
             Team Health Diagnostic
           </h1>
           <p style={{ fontFamily: "'Inter', sans-serif", fontSize: "18px", color: COLORS.slateLight, lineHeight: 1.75, fontWeight: "300", maxWidth: "580px", margin: "0 0 36px" }}>
-            A diagnostic for leaders who want an honest picture of their team's health. Run it on paper in a group setting, or online with a private link your team answers anonymously. Built around three pillars every healthy organization needs.
+            A diagnostic for leaders who want an honest picture of their team's health. Share one private link, your team answers anonymously, and you see your read side by side with theirs. Prefer paper? A print kit is included. Built around three pillars every healthy organization needs.
           </p>
           <BuyBlock />
         </div>
@@ -133,14 +133,14 @@ export default function TeamHealthLanding() {
             <span style={{ fontFamily: "'Inter', sans-serif", fontSize: "11px", fontWeight: "600", letterSpacing: "3px", color: COLORS.crimson, textTransform: "uppercase" }}>What's Included</span>
           </div>
           <h2 style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "clamp(24px, 4vw, 36px)", fontWeight: "700", color: COLORS.ink, lineHeight: 1.2, letterSpacing: "-0.5px", margin: "0 0 36px" }}>
-            Print it or run it online. Either way, you get the full picture.
+            Run it online or print it. Either way, you get the full picture.
           </h2>
           {[
-            { page: "Page 1", title: "Participant Worksheet", desc: "15 statements rated 1–5, grouped by pillar. Each person fills this out independently. Includes a tally box at the bottom of each pillar section so participants can calculate their own scores." },
-            { page: "Page 2", title: "Facilitator Tally Sheet", desc: "An anonymous grid for the facilitator to record each person's scores, calculate the team average per pillar, and see the overall results. Includes a quick score reference and calculation instructions." },
-            { page: "Page 3", title: "Score Interpretation Guide", desc: "For every score band — Thriving, Healthy, Growing, Needs Attention, At Risk — across all three pillars: a clear explanation of what the score means and specific next steps." },
-            { page: "Digital", title: "Online Team Session", desc: "Prefer to run it online? Start a session, share one link, and your team answers anonymously on their phones. You answer too, then see your read side by side with your team's, with a written diagnosis and action steps for each pillar." },
-            { page: "Online", title: "Expanded Interpretation Guide", desc: "Unlocked with your access code: real-world examples of what each score looks like on a team, plus specific ideas for how to act on it, for every band in every pillar." },
+            { page: "Online", title: "Online Team Session", desc: "Start a session, share one link, and your team answers anonymously on their phones. You answer too, then see your read side by side with your team's, with a written diagnosis and action steps for each pillar." },
+            { page: "Online", title: "Expanded Interpretation Guide", desc: "Real-world examples of what each score looks like on a team, plus specific ideas for how to act on it, for every band in every pillar." },
+            { page: "Print · 1", title: "Participant Worksheet", desc: "For group settings without devices: 15 statements rated 1–5, grouped by pillar. Each person fills this out independently, with a tally box at the bottom of each pillar section." },
+            { page: "Print · 2", title: "Facilitator Tally Sheet", desc: "An anonymous grid for the facilitator to record each person's scores, calculate the team average per pillar, and see the overall results." },
+            { page: "Print · 3", title: "Score Interpretation Guide", desc: "For every score band — Thriving, Healthy, Growing, Needs Attention, At Risk — across all three pillars: what the score means and specific next steps." },
           ].map((item, i) => (
             <div key={item.page} style={{ display: "flex", gap: "20px", padding: "24px 0", borderBottom: i < 4 ? `1px solid ${COLORS.border}` : "none" }}>
               <div style={{ background: COLORS.crimson, borderRadius: "6px", padding: "8px 12px", height: "fit-content", flexShrink: 0 }}>
@@ -163,7 +163,7 @@ export default function TeamHealthLanding() {
             <span style={{ fontFamily: "'Inter', sans-serif", fontSize: "11px", fontWeight: "600", letterSpacing: "3px", color: COLORS.crimson, textTransform: "uppercase" }}>How It Works</span>
           </div>
           <h2 style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "clamp(24px, 4vw, 36px)", fontWeight: "700", color: COLORS.ink, lineHeight: 1.2, letterSpacing: "-0.5px", margin: "0 0 44px", maxWidth: "480px" }}>
-            Six steps. No tech required.
+            Six steps. Online or on paper.
           </h2>
           <div style={{ display: "flex", flexDirection: "column" }}>
             {STEPS.map((step, i) => (
@@ -190,7 +190,7 @@ export default function TeamHealthLanding() {
             Ready to run it with your team?
           </h2>
           <p style={{ fontFamily: "'Inter', sans-serif", fontSize: "16px", color: COLORS.slateLight, lineHeight: 1.75, fontWeight: "300", margin: "0 0 36px" }}>
-            One purchase, yours to keep. Print it, save it as a PDF, and run it as often as you like. No account required — your access code arrives by email right after checkout.
+            One purchase, yours to keep. Run it online with as many teams as you like, or print it and save it as a PDF. No account required — your access code arrives by email right after checkout.
           </p>
           <div style={{ display: "flex", justifyContent: "center" }}><BuyBlock /></div>
         </div>
