@@ -245,7 +245,7 @@ function Framework() {
 
 // The Gumroad link lives in licenseAccess.js. Until it is set, this card sends people to the contact form.
 
-function ToolCard({ eyebrow, title, description, accentColor, href, price, cta = "Launch Tool", external = true }) {
+function ToolCard({ eyebrow, title, description, accentColor, href, price, cta = "Launch Tool", external = true, secondaryHref, secondaryLabel }) {
   return (
     <div style={{
       background: COLORS.white, border: `1px solid ${COLORS.border}`, borderRadius: "8px",
@@ -275,6 +275,11 @@ function ToolCard({ eyebrow, title, description, accentColor, href, price, cta =
       }}>
         {cta} <span>→</span>
       </a>
+      {secondaryHref && (
+        <a href={secondaryHref} style={{ marginTop: "14px", textAlign: "center", fontFamily: "'Inter', sans-serif", fontSize: "13px", fontWeight: "500", color: COLORS.slate, textDecoration: "underline", textUnderlineOffset: "4px" }}>
+          {secondaryLabel}
+        </a>
+      )}
     </div>
   );
 }
@@ -316,6 +321,8 @@ function Tools() {
             href={TEAM_HEALTH_GUMROAD_URL || "#contact"}
             cta="Get the Diagnostic"
             external={!!TEAM_HEALTH_GUMROAD_URL}
+            secondaryHref="/team-health/access"
+            secondaryLabel="Already have an access code? Enter it here"
           />
         </div>
 
