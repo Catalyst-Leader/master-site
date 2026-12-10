@@ -2,7 +2,7 @@
 // Needs one environment variable in Netlify: GUMROAD_PRODUCT_ID
 // (Site configuration → Environment variables).
 
-exports.handler = async (event) => {
+export const handler = async (event) => {
   const headers = {
     'Content-Type': 'application/json',
     'Cache-Control': 'no-store',
