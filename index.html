@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#F7F2E9" />
+
+    <title>Catalyst Leadership Co.</title>
+    <meta
+      name="description"
+      content="Discover how you're designed to build. Design Code helps individuals and teams — in ministries and organizations — discover how they're wired to contribute, by Catalyst Leadership Co."
+    />
+
+    <!-- Open Graph / Social Preview -->
+    <meta property="og:title" content="Catalyst Leadership Co." />
+    <meta
+      property="og:description"
+      content="Leadership development tools and frameworks for ministries and organizations — including Design Code, a free assessment to discover how you're designed to build."
+    />
+    <meta property="og:image" content="/og-image.png" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Analytics (Google Analytics 4) -->
+    <!-- Replace G-XXXXXXXXXX with your own GA4 Measurement ID -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-XXXXXXXXXX');
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+
+    <!--
+      Hidden static forms — required for Netlify to detect and process
+      forms submitted from this single-page app. Do not remove.
+      These are never shown to users; the real forms are rendered by React.
+    -->
+    <form name="contact" data-netlify="true" hidden>
+      <input type="text" name="name" />
+      <input type="email" name="email" />
+      <input type="text" name="organization" />
+      <textarea name="message"></textarea>
+    </form>
+    <form name="lead-capture" data-netlify="true" hidden>
+      <input type="email" name="email" />
+      <input type="text" name="profile" />
+    </form>
+  </body>
+</html>
